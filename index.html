@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Judex Landing Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .hero {
+            background: #f7f7f7;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .statistics, .mechanism, .projections, .comparison {
+            padding: 30px 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        table, th, td {
+            border: 1px solid #000;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Welcome to Judex</h1>
+        <p>Your solution for data accessibility challenges.</p>
+    </section>
+
+    <section class="statistics">
+        <h2>Problem Statistics</h2>
+        <p>Over 1 billion people have disabilities that impact their ability to access data.</p>
+    </section>
+
+    <section class="mechanism">
+        <h2>How it Works</h2>
+        <p>Judex utilizes innovative algorithms to ensure data is accessible for everyone.</p>
+    </section>
+
+    <section class="projections">
+        <h2>Impact Projections</h2>
+        <p>With Judex, we estimate a 40% increase in data accessibility over the next 5 years.</p>
+    </section>
+
+    <section class="comparison">
+        <h2>Comparison Table</h2>
+        <table>
+            <tr>
+                <th>Feature</th>
+                <th>Judex</th>
+                <th>Competitor A</th>
+            </tr>
+            <tr>
+                <td>Accessibility Score</td>
+                <td>95%</td>
+                <td>85%</td>
+            </tr>
+            <tr>
+                <td>User Satisfaction</td>
+                <td>4.8/5</td>
+                <td>4.2/5</td>
+            </tr>
+        </table>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Chart.js initialization code here
+        const ctx = document.getElementById('myChart').getContext('2d');
+        const myChart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Red', 'Blue', 'Yellow'],
+                datasets: [{
+                    label: '# of Votes',
+                    data: [12, 19, 3],
+                    backgroundColor: [
+                        'rgba(255, 99, 132, 0.2)',
+                        'rgba(54, 162, 235, 0.2)',
+                        'rgba(255, 206, 86, 0.2)'
+                    ],
+                    borderColor: [
+                        'rgba(255, 99, 132, 1)',
+                        'rgba(54, 162, 235, 1)',
+                        'rgba(255, 206, 86, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
